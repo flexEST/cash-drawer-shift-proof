@@ -1,0 +1,33 @@
+{
+  "denominations": [100, 500, 1000],
+  "shifts": [
+    {
+      "id": "morning",
+      "drawer": "north",
+      "sequence": 1,
+      "openedBy": "cashier-1",
+      "closedBy": "cashier-1",
+      "opening": {"100": 5, "500": 3, "1000": 1},
+      "closing": {"100": 4, "500": 3, "1000": 2},
+      "entries": [
+        {"id": "t1", "sequence": 1, "kind": "sale", "amount": 1400, "reference": "receipt-1"},
+        {"id": "t2", "sequence": 2, "kind": "drop", "amount": 500, "reference": "safe-slip-1"}
+      ]
+    },
+    {
+      "id": "evening",
+      "drawer": "north",
+      "sequence": 2,
+      "handedFrom": "cashier-1",
+      "openedBy": "cashier-2",
+      "closedBy": "cashier-2",
+      "opening": {"100": 9, "500": 2, "1000": 2},
+      "closing": {"100": 6, "500": 2, "1000": 2},
+      "entries": [
+        {"id": "t3", "sequence": 3, "kind": "refund", "amount": 200},
+        {"id": "t4", "sequence": 2, "kind": "paid-in", "amount": 100, "reference": "float-slip-2"},
+        {"id": "t4", "sequence": 4, "kind": "paid-in", "amount": 100, "reference": "float-slip-2"}
+      ]
+    }
+  ]
+}
